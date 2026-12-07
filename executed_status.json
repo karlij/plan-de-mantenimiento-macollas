@@ -17,11 +17,7 @@
     "15": "2026-10-14",
     "16": "2026-10-28",
     "17": "2026-11-11",
-    "18": {
-      "status": "rescheduled",
-      "date": "2026-12-02",
-      "reason": ""
-    },
+    "18": "2026-12-06",
     "cycles": true,
     "actualDates": true,
     "shiftFromCycle": true
